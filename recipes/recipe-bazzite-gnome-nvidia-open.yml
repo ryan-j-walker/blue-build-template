@@ -29,6 +29,7 @@ modules:
         - fedora-chromium-config-gnome
         - rom-properties
         - waydroid
+        - webapp-manager
     install:
       packages:
         - adobe-source-serif-pro-fonts
