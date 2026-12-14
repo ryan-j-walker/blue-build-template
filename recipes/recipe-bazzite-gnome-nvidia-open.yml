@@ -42,7 +42,6 @@ modules:
         - fuse
         - fuse-encfs
         - fuse-libs
-        - google-chrome-stable
         - heif-pixbuf-loader
         - liberation-fonts-all
         - lm_sensors
