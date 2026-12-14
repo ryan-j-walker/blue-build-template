@@ -36,6 +36,7 @@ modules:
         - adwaita-fonts-all
         - autofs
         - bcache-tools
+        - code
         - containerd
         - distrobox
         - firewall-config
@@ -61,9 +62,6 @@ modules:
         - repo: brave-browser-beta
           packages:
             - brave-browser-beta
-        - repo: vscode
-          packages:
-            - code
 
   - type: script
     snippets:
