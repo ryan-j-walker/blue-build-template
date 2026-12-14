@@ -15,8 +15,6 @@ modules:
   - type: dnf
     repos:
       cleanup: true
-      enable:
-        - google-chrome
       files:
         - https://brave-browser-rpm-beta.s3.brave.com/brave-browser-beta.repo
         - vscode.repo
