@@ -59,6 +59,7 @@ modules:
         - rclone
         - solaar
         - solaar-udev
+        - wine-mono
         - xdg-terminal-exec
         - repo: brave-browser-beta
           packages:
